@@ -1,0 +1,9 @@
+[
+  {
+    "inputs": [],
+    "name": "getXAGPriceUpdated",
+    "outputs": [{"internalType": "uint256", "name": "priceRaw", "type": "uint256"}],
+    "stateMutability": "view",
+    "type": "function"
+  }
+]
