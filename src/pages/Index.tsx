@@ -5,6 +5,7 @@ import { usePledges } from '@/hooks/usePledges';
 import { BalanceCard } from '@/components/BalanceCard';
 import { PriceCard } from '@/components/PriceCard';
 import { PledgesTable } from '@/components/PledgesTable';
+import { WalletConnect } from '@/components/WalletConnect';
 
 const Index = () => {
   const { provider, account, isCorrectNetwork } = useEthereum();
@@ -13,21 +14,7 @@ const Index = () => {
   const { data: pledges, isLoading: pledgesLoading } = usePledges(provider, account);
 
   if (!account) {
-    return (
-      <div className="container py-5">
-        <div className="row justify-content-center">
-          <div className="col-md-8 text-center">
-            <div className="card border-0 shadow-sm p-5">
-              <i className="bi bi-wallet2 display-1 text-muted mb-4"></i>
-              <h2 className="mb-3">Bem-vindo ao Pledge Platform</h2>
-              <p className="text-muted mb-4">
-                Conecte sua carteira Metamask para começar a gerenciar seus pledges.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    );
+    return <WalletConnect />;
   }
 
   if (!isCorrectNetwork) {
