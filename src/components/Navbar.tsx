@@ -24,31 +24,6 @@ export function Navbar() {
         
         <div className="collapse navbar-collapse" id="navbarNav">
           <ul className="navbar-nav ms-auto align-items-center">
-            <li className="nav-item">
-              <Link className="nav-link" to="/">
-                <i className="bi bi-house-door me-1"></i>
-                Dashboard
-              </Link>
-            </li>
-            <li className="nav-item">
-              <Link className="nav-link" to="/admin">
-                <i className="bi bi-gear me-1"></i>
-                Admin
-              </Link>
-            </li>
-            <li className="nav-item">
-              <Link className="nav-link" to="/config">
-                <i className="bi bi-info-circle me-1"></i>
-                Config
-              </Link>
-            </li>
-            <li className="nav-item">
-              <Link className="nav-link" to="/approve">
-                <i className="bi bi-check-circle me-1"></i>
-                Approve USDC
-              </Link>
-            </li>
-            
             <li className="nav-item ms-3">
               {!account ? (
                 <button 
