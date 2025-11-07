@@ -42,6 +42,12 @@ export function Navbar() {
                 Config
               </Link>
             </li>
+            <li className="nav-item">
+              <Link className="nav-link" to="/approve">
+                <i className="bi bi-check-circle me-1"></i>
+                Approve USDC
+              </Link>
+            </li>
             
             <li className="nav-item ms-3">
               {!account ? (

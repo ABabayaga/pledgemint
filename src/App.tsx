@@ -10,6 +10,7 @@ import { NetworkWarning } from "./components/NetworkWarning";
 import Index from "./pages/Index";
 import Admin from "./pages/Admin";
 import Config from "./pages/Config";
+import Approve from "./pages/Approve";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -25,6 +26,7 @@ const App = () => (
             <Route path="/" element={<Index />} />
             <Route path="/admin" element={<Admin />} />
             <Route path="/config" element={<Config />} />
+            <Route path="/approve" element={<Approve />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </main>
